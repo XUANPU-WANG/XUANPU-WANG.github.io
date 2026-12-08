@@ -1,6 +1,6 @@
 /* Add approved video paths here; the same CoFiNav clip appears on both pages. */
 const VIDEO_SOURCES = {
-  throwing: '',
+  throwing: 'files/throwing.mp4',
   cofinav: 'files/cofinav.mp4',
   'uav-ugv': 'files/UGVUAV.mp4'
 };
